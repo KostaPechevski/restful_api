@@ -49,11 +49,19 @@ http://127.0.0.1:8000/api
 
 ```json
 {
-  "title": "Save the City Park",
-  "description": "Protect green space for the local community.",
-  "category": "Environment",
-  "author_id": 1,
-  "signees": 3200
+    "data": {
+        "id": 52,
+        "title": "Hello Darling",
+        "description": "Ea in qui dolorem culpa provident ipsum minus. Aut autem quia atque. Amet et officiis corporis adipisci.",
+        "category": "Distinctio tempora temporibus nostrum est.",
+        "author": {
+            "id": 7,
+            "name": "Ulises Bode DDS",
+            "created_at": "2026-03-27T13:52:31.000000Z",
+            "updated_at": "2026-03-27T13:52:31.000000Z"
+        },
+        "signees": 378705
+    }
 }
 ```
 
@@ -80,13 +88,6 @@ php artisan serve
 - Petition list responses are wrapped via `PetitionCollection` (includes metadata + `data`).
 - Single resource responses use `PetitionResource` and `AuthorResource`.
 - This API is currently focused on petitions/authors only.
-
-## Future Improvements
-
-- Add request validation classes
-- Add feature tests for API endpoints
-- Add pagination/filtering/sorting for list endpoints
-- Add OpenAPI/Swagger documentation
 
 ## License
 
